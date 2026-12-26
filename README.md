@@ -13,4 +13,5 @@ I have a website thats called https://harryamagames.pages.dev, im trying to work
 
 If anyone wants to email me/DMCA, email is: ricefarmes9@gmail.com
 
+youtube link: https://www.youtube.com/@ricefarmes
 
